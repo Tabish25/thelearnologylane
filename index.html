@@ -12,20 +12,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --ink:#0c231d;
-    --emerald:#12362c;
-    --emerald-2:#1a4a3b;
-    --emerald-soft:#e6ede6;
-    --cream:#f8f2e4;
-    --cream-2:#f3ead3;
-    --paper:#fffcf4;
-    --gold:#c2a164;
-    --gold-2:#a9884e;
-    --gold-soft:#efe3c3;
-    --text:#1e2b26;
-    --muted:#5d6f66;
-    --line:rgba(18,54,44,.14);
-    --line-light:rgba(248,242,228,.18);
+    --ink:#171516;
+    --emerald:#262425;
+    --emerald-2:#363233;
+    --emerald-soft:#ede9e2;
+    --cream:#ffffff;
+    --cream-2:#f2ede3;
+    --paper:#ffffff;
+    --gold:#a68a4b;
+    --gold-2:#887858;
+    --gold-bright:#c9a86a;
+    --gold-soft:#efe6cf;
+    --text:#262425;
+    --muted:#6f6a66;
+    --line:rgba(38,36,37,.14);
+    --line-light:rgba(255,255,255,.18);
     --radius:20px;
     --bottom-padding:0px;
     --header-h:118px;
@@ -54,22 +55,22 @@
   /* ---------- pattern ---------- */
   .pattern-bg{
     background-color:var(--ink);
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23c2a164' stroke-opacity='0.13' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3Cpath d='M0 0 H24 M0 0 V24 M96 0 H72 M96 0 V24 M0 96 H24 M0 96 V72 M96 96 H72 M96 96 V72'/%3E%3C/g%3E%3C/svg%3E");
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23a68a4b' stroke-opacity='0.16' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3Cpath d='M0 0 H24 M0 0 V24 M96 0 H72 M96 0 V24 M0 96 H24 M0 96 V72 M96 96 H72 M96 96 V72'/%3E%3C/g%3E%3C/svg%3E");
     background-size:96px 96px;
   }
   .pattern-cream{
     background-color:var(--cream);
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%2312362c' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3C/g%3E%3C/svg%3E");
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23262425' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M48 6 L58 38 L90 48 L58 58 L48 90 L38 58 L6 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3C/g%3E%3C/svg%3E");
     background-size:96px 96px;
   }
 
   /* ---------- header ---------- */
   header.site{
     position:-webkit-sticky;position:sticky;top:0;z-index:100;
-    background:rgba(12,35,29,.98);
+    background:rgba(23,21,22,.98);
     backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line-light);
-    box-shadow:0 8px 28px rgba(12,35,29,.22);
+    box-shadow:0 8px 28px rgba(23,21,22,.22);
   }
   .navwrap{
     max-width:1120px;margin:0 auto;padding:0 20px;
@@ -89,10 +90,10 @@
   .brand-sub{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:2px}
   nav.main{display:none}
   nav.main a{
-    color:rgba(248,242,228,.88);text-decoration:none;font-size:14px;font-weight:600;
+    color:rgba(255,255,255,.88);text-decoration:none;font-size:14px;font-weight:600;
     padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px;
   }
-  nav.main a:hover{color:#fff;background:rgba(248,242,228,.08)}
+  nav.main a:hover{color:#fff;background:rgba(255,255,255,.08)}
   @media(min-width:860px){ nav.main{display:flex;align-items:center;gap:2px} }
 
   /* mobile quick nav — single swipeable row inside the sticky header,
@@ -108,7 +109,7 @@
   .quicknav a{
     flex:0 0 auto;white-space:nowrap;color:var(--cream);text-decoration:none;font-size:13px;font-weight:700;
     border:1px solid var(--line-light);border-radius:999px;padding:8px 14px;min-height:36px;
-    display:inline-flex;align-items:center;background:rgba(248,242,228,.04);
+    display:inline-flex;align-items:center;background:rgba(255,255,255,.04);
   }
   .quicknav a:active,.quicknav a:focus-visible{background:var(--gold);color:var(--ink);border-color:var(--gold)}
   @media(min-width:860px){ .quicknav{display:none} }
@@ -131,7 +132,7 @@
   h1,h2,h3{margin:0;line-height:1.08}
   h2.title{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,6vw,52px);font-weight:600;letter-spacing:-.01em}
   .lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:62ch}
-  .lead.on-dark{color:rgba(248,242,228,.78)}
+  .lead.on-dark{color:rgba(255,255,255,.78)}
 
   /* ---------- hero ---------- */
   .hero{color:var(--cream);position:relative;overflow:hidden}
@@ -144,7 +145,7 @@
     font-size:clamp(44px,9.5vw,76px);font-weight:600;line-height:.98;letter-spacing:-.015em;margin-top:18px;
   }
   .hero h1 em{font-style:italic;color:var(--gold);font-weight:500}
-  .hero .mission{margin-top:20px;font-size:17.5px;line-height:1.75;color:rgba(248,242,228,.82);max-width:54ch}
+  .hero .mission{margin-top:20px;font-size:17.5px;line-height:1.75;color:rgba(255,255,255,.82);max-width:54ch}
   .hero .mission strong{color:var(--cream);font-weight:700}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
   .btn{
@@ -153,32 +154,32 @@
     font-weight:800;font-size:14.5px;border:1px solid transparent;cursor:pointer;font-family:inherit;
   }
   .btn-gold{background:var(--gold);color:var(--ink)}
-  .btn-gold:hover{background:#d3b67c}
-  .btn-ghost{background:transparent;color:var(--cream);border-color:rgba(248,242,228,.35)}
+  .btn-gold:hover{background:#c9a86a}
+  .btn-ghost{background:transparent;color:var(--cream);border-color:rgba(255,255,255,.35)}
   .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
   .btn-dark{background:var(--emerald);color:var(--cream)}
   .btn-dark:hover{background:var(--emerald-2)}
   .btn-outline{background:transparent;color:var(--emerald);border-color:var(--line)}
   .btn-outline:hover{border-color:var(--gold-2);color:var(--gold-2)}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13.5px;color:rgba(248,242,228,.65);font-weight:600}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13.5px;color:rgba(255,255,255,.65);font-weight:600}
   .hero-meta span{display:inline-flex;align-items:center;gap:8px}
   .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);flex:0 0 auto}
 
   /* arch verse card in hero */
   .arch-card{
-    background:linear-gradient(180deg,#173f33,#0f2c23);
-    border:1px solid rgba(194,161,100,.45);
+    background:linear-gradient(180deg,#363233,#171516);
+    border:1px solid rgba(166,138,75,.45);
     border-radius:220px 220px 18px 18px;
     padding:42px 26px 28px;text-align:center;position:relative;
   }
   .arch-card::before{
-    content:"";position:absolute;inset:10px;border:1px solid rgba(194,161,100,.22);
+    content:"";position:absolute;inset:10px;border:1px solid rgba(166,138,75,.22);
     border-radius:210px 210px 12px 12px;pointer-events:none;
   }
   .arch-card .ar{font-size:clamp(24px,5.4vw,31px);line-height:2;color:var(--gold-soft)}
   .arch-card .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(20px,4.6vw,25px);line-height:1.45;color:var(--cream);margin-top:14px}
   .arch-card .ref{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-  .arch-card .label{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(248,242,228,.55);margin-bottom:16px}
+  .arch-card .label{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:16px}
 
   .hero-strip{border-top:1px solid var(--line-light);margin-top:52px}
   .hero-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr)}
@@ -187,7 +188,7 @@
   .strip-item:first-child{border-left:none;padding-left:0}
   @media(max-width:859px){ .strip-item:nth-child(3){border-left:none;padding-left:0} }
   .strip-item b{display:block;font-family:"Cormorant Garamond",serif;font-size:19px;font-weight:600;color:var(--cream)}
-  .strip-item span{font-size:12.5px;color:rgba(248,242,228,.6);font-weight:600}
+  .strip-item span{font-size:12.5px;color:rgba(255,255,255,.6);font-weight:600}
 
   /* ---------- verse of the day ---------- */
   .verse-layout{display:grid;gap:28px}
@@ -200,7 +201,7 @@
     background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
     padding:30px 26px;position:relative;overflow:hidden;
   }
-  .verse-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),#e2cd97,var(--gold))}
+  .verse-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),#c9a86a,var(--gold))}
   .verse-card .ar{font-size:clamp(25px,5.6vw,33px);line-height:2.05;text-align:right;color:var(--emerald)}
   .verse-card .en{font-family:"Cormorant Garamond",serif;font-size:clamp(23px,5vw,30px);line-height:1.4;font-weight:600;color:var(--ink);margin-top:18px}
   .verse-card .refrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
@@ -209,13 +210,13 @@
     display:inline-flex;align-items:center;gap:8px;background:var(--emerald-soft);color:var(--emerald);
     border:none;border-radius:999px;padding:9px 15px;min-height:38px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;
   }
-  .copy-btn:hover{background:#d9e4d7}
+  .copy-btn:hover{background:#e8e2d6}
   .copy-note{font-size:12.5px;color:var(--gold-2);font-weight:700;min-height:18px;margin-top:10px}
   .reflect-box{
     background:var(--emerald);color:var(--cream);border-radius:var(--radius);padding:28px 26px;
   }
   .reflect-box h3{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600}
-  .reflect-box p{color:rgba(248,242,228,.82);font-size:15.5px;line-height:1.75;margin:12px 0 0}
+  .reflect-box p{color:rgba(255,255,255,.82);font-size:15.5px;line-height:1.75;margin:12px 0 0}
   .reflect-box .pause{margin-top:18px;padding-top:16px;border-top:1px solid var(--line-light);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;color:var(--gold-soft)}
   .verse-nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
   .verse-nav button{
@@ -250,26 +251,26 @@
 
   /* ---------- reflections ---------- */
   .dark-section{color:var(--cream)}
-  .dark-section .lead{color:rgba(248,242,228,.72)}
+  .dark-section .lead{color:rgba(255,255,255,.72)}
   .post-list{display:grid;gap:16px;margin-top:36px}
   @media(min-width:860px){ .post-list{grid-template-columns:1fr 1fr;gap:20px} }
   .post{
-    background:rgba(248,242,228,.045);border:1px solid var(--line-light);border-radius:var(--radius);
+    background:rgba(255,255,255,.045);border:1px solid var(--line-light);border-radius:var(--radius);
     padding:26px 24px;display:flex;flex-direction:column;gap:0;text-decoration:none;color:var(--cream);
     transition:border-color .25s ease,background .25s ease;
   }
-  .post:hover{border-color:rgba(194,161,100,.6);background:rgba(248,242,228,.07)}
+  .post:hover{border-color:rgba(166,138,75,.6);background:rgba(255,255,255,.07)}
   .post-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
   .post-tag{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--ink);background:var(--gold);border-radius:999px;padding:5px 11px}
-  .post-tag.soft{background:transparent;color:var(--gold);border:1px solid rgba(194,161,100,.55)}
+  .post-tag.soft{background:transparent;color:var(--gold);border:1px solid rgba(166,138,75,.55)}
   .post-arrow{color:var(--gold);font-size:18px;line-height:1}
   .post h3{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;line-height:1.15;margin-top:18px}
   .post .ar{font-size:21px;line-height:1.95;color:var(--gold-soft);margin-top:14px}
-  .post p{margin:12px 0 0;color:rgba(248,242,228,.74);font-size:15px;line-height:1.7}
+  .post p{margin:12px 0 0;color:rgba(255,255,255,.74);font-size:15px;line-height:1.7}
   .post .verse-line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19.5px;line-height:1.5;color:var(--cream);margin-top:14px}
-  .post .src{margin-top:auto;padding-top:18px;font-size:12.5px;font-weight:700;color:rgba(248,242,228,.5)}
+  .post .src{margin-top:auto;padding-top:18px;font-size:12.5px;font-weight:700;color:rgba(255,255,255,.5)}
   .posts-foot{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-  .posts-foot p{margin:0;font-size:14px;color:rgba(248,242,228,.62);max-width:52ch}
+  .posts-foot p{margin:0;font-size:14px;color:rgba(255,255,255,.62);max-width:52ch}
 
   /* ---------- dua cards ---------- */
   .dua-band{
@@ -291,8 +292,8 @@
   .dua-band p{margin:8px 0 0;color:var(--muted);font-size:15.5px;line-height:1.7;max-width:56ch}
   .books-note{
     margin-top:14px;display:flex;gap:14px;align-items:flex-start;
-    border:1px dashed rgba(169,136,78,.55);border-radius:var(--radius);
-    padding:18px 20px;color:var(--emerald);background:rgba(255,252,244,.6);
+    border:1px dashed rgba(136,120,88,.55);border-radius:var(--radius);
+    padding:18px 20px;color:var(--emerald);background:rgba(255,255,255,.65);
   }
   .books-note svg{flex:0 0 auto;margin-top:3px;color:var(--gold-2)}
   .books-note p{margin:0;font-size:14.5px;line-height:1.7;color:var(--muted)}
@@ -309,7 +310,7 @@
     border-radius:220px 220px var(--radius) var(--radius);
     background:var(--emerald);color:var(--cream);padding:52px 30px 32px;text-align:center;position:relative;
   }
-  .about-quote::before{content:"";position:absolute;inset:10px;border:1px solid rgba(194,161,100,.3);border-radius:210px 210px 12px 12px;pointer-events:none}
+  .about-quote::before{content:"";position:absolute;inset:10px;border:1px solid rgba(166,138,75,.3);border-radius:210px 210px 12px 12px;pointer-events:none}
   .about-quote .ar{font-size:26px;line-height:2;color:var(--gold-soft)}
   .about-quote .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;line-height:1.5;margin-top:14px}
   .about-quote .ref{margin-top:14px;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
@@ -328,20 +329,20 @@
   @media(min-width:860px){ .follow-card{padding:56px 40px} }
   .follow-card h2{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,6.5vw,54px);font-weight:600;line-height:1.05}
   .follow-card h2 em{font-style:italic;color:var(--gold)}
-  .follow-card p{color:rgba(248,242,228,.78);font-size:16.5px;line-height:1.75;max-width:56ch;margin:16px auto 0}
+  .follow-card p{color:rgba(255,255,255,.78);font-size:16.5px;line-height:1.75;max-width:56ch;margin:16px auto 0}
   .ig-handle{
-    display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:rgba(248,242,228,.06);
-    border:1px solid rgba(194,161,100,.5);border-radius:999px;padding:8px 8px 8px 20px;min-height:52px;
+    display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:rgba(255,255,255,.06);
+    border:1px solid rgba(166,138,75,.5);border-radius:999px;padding:8px 8px 8px 20px;min-height:52px;
     font-weight:800;font-size:15.5px;color:var(--cream);text-decoration:none;flex-wrap:wrap;justify-content:center;
   }
   .ig-handle .go{background:var(--gold);color:var(--ink);border-radius:999px;padding:9px 16px;font-size:13.5px}
   .ig-handle:hover{border-color:var(--gold)}
-  .follow-notes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:24px;font-size:13.5px;color:rgba(248,242,228,.6);font-weight:600}
+  .follow-notes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:24px;font-size:13.5px;color:rgba(255,255,255,.6);font-weight:600}
 
   footer.site{padding:34px 0 40px;color:var(--cream)}
   .foot-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
   .foot-row .brand-name{font-size:19px}
-  footer.site p{margin:10px 0 0;font-size:13px;color:rgba(248,242,228,.55);line-height:1.7;max-width:64ch}
+  footer.site p{margin:10px 0 0;font-size:13px;color:rgba(255,255,255,.55);line-height:1.7;max-width:64ch}
   footer.site a{color:var(--gold);text-decoration:none;font-weight:700}
   footer.site a:hover{text-decoration:underline}
 
@@ -611,7 +612,7 @@
           <div class="arabic ar" lang="ar" dir="rtl">إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
           <p class="en">&ldquo;Indeed, with hardship comes ease.&rdquo;</p>
           <div class="ref">Surah Ash-Sharh · 94:6</div>
-          <p style="margin-top:26px;font-size:14px;line-height:1.7;color:rgba(248,242,228,.65)">A verse the page returns to often — for anyone reading this on a difficult day.</p>
+          <p style="margin-top:26px;font-size:14px;line-height:1.7;color:rgba(255,255,255,.65)">A verse the page returns to often — for anyone reading this on a difficult day.</p>
         </div>
       </div>
     </div>
@@ -625,7 +626,7 @@
         <h2 style="margin-top:18px">Walk the lane,<br/><em>one verse at a time.</em></h2>
         <p>Verses, duas and reflections are posted on Instagram. Follow the page to receive them in your feed — and send a message there for questions, requests, or a verse you would like to see shared.</p>
         <a class="ig-handle" href="https://www.instagram.com/thelearnologylane/" target="_blank" rel="noopener">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#c2a164" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="#c2a164" stroke="none"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a68a4b" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="#a68a4b" stroke="none"/></svg>
           @thelearnologylane
           <span class="go">Follow on Instagram</span>
         </a>
